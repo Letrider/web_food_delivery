@@ -1,0 +1,41 @@
+/* [project]/src/components/UI/DishTab/DishTab.module.scss.module.css [client] (css) */
+.DishTab-module-scss-module__AWYWHW__tab {
+  cursor: pointer;
+  background-color: #fff;
+  border-radius: .888889vh;
+  justify-content: center;
+  align-items: center;
+  gap: .888889vh;
+  width: 23.3333vh;
+  height: 7.77778vh;
+  display: flex;
+}
+
+.DishTab-module-scss-module__AWYWHW__tab > img {
+  object-fit: contain;
+}
+
+.DishTab-module-scss-module__AWYWHW__tab > span {
+  font-family: Rubik;
+  font-size: 2.22222vh;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.DishTab-module-scss-module__AWYWHW__tab {
+  transition: all .1s ease-in;
+}
+
+.DishTab-module-scss-module__AWYWHW__tab.DishTab-module-scss-module__AWYWHW__active {
+  color: #fff;
+  background-color: #ff7a50;
+  transition: all .1s ease-in;
+  box-shadow: 0 .444444vh 1.33333vh rgba(0, 0, 0, .12);
+}
+
+.DishTab-module-scss-module__AWYWHW__activeIcon, .DishTab-module-scss-module__AWYWHW__activeIcon path {
+  fill: #fff;
+}
+
+/*# sourceMappingURL=src_components_UI_DishTab_DishTab_module_scss_module_css_65f1660e._.single.css.map*/

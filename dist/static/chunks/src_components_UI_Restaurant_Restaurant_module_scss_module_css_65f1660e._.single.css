@@ -1,0 +1,46 @@
+/* [project]/src/components/UI/Restaurant/Restaurant.module.scss.module.css [client] (css) */
+.Restaurant-module-scss-module__I-Z5Yq__item {
+  background-color: #fff;
+  border-radius: 5.88889vh .555556vh;
+  flex-direction: column;
+  width: 40vh;
+  height: 46.6667vh;
+  display: flex;
+  overflow: hidden;
+}
+
+.Restaurant-module-scss-module__I-Z5Yq__item > h1 {
+  margin-left: 2.22222vh;
+  font-size: 2.66667vh;
+}
+
+.Restaurant-module-scss-module__I-Z5Yq__item > .Restaurant-module-scss-module__I-Z5Yq__time {
+  align-items: center;
+  gap: 1.11111vh;
+  margin-top: 1.11111vh;
+  margin-left: 2.22222vh;
+  display: flex;
+}
+
+.Restaurant-module-scss-module__I-Z5Yq__item > .Restaurant-module-scss-module__I-Z5Yq__time span {
+  color: #363853;
+  font-size: 1.44444vh;
+  font-weight: 300;
+}
+
+.Restaurant-module-scss-module__I-Z5Yq__img {
+  object-fit: cover;
+  width: 40vh;
+  height: 33.3333vh;
+  margin-bottom: 2.22222vh;
+}
+
+.Restaurant-module-scss-module__I-Z5Yq__buttonNext {
+  border-radius: 2.22222vh 2.22222vh 0;
+  width: 8.88889vh;
+  height: 3.33333vh;
+  margin-left: 3.33333vh;
+  box-shadow: 0 .555556vh 1.33333vh rgba(255, 104, 56, .19);
+}
+
+/*# sourceMappingURL=src_components_UI_Restaurant_Restaurant_module_scss_module_css_65f1660e._.single.css.map*/

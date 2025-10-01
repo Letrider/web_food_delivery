@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/src/components/Sections/Fourth/Users/letrider/Documents/GitHub/web_food_delivery/src/components/Sections/Fourth/Fourth.module.scss","turbopack:///turbopack:///[project]/src/components/Sections/Fourth/Users/letrider/Documents/GitHub/web_food_delivery/src/styles/_variables.scss"],"sourcesContent":["\n      @use \"@/styles/_variables.scss\" as *;\n      @use \"@/styles/_functions.scss\" as *;\n    \n\n.section {\n\twidth: 100vw;\n\theight: 130vh;\n\n\tdisplay: flex;\n\talign-items: center;\n\tflex-direction: column;\n\n\tpadding-inline: vh(160);\n  \tpadding-top: vh(100);\n\tpadding-bottom: vh(70);\n  \tposition: relative;\n\n\t&>h1 {\n\t\tcolor: var(--Primary, #363853);\n\t\tfont-family: Rubik;\n\t\tfont-size: vh(36);\n\t\tfont-weight: 600;\n\n\t\tmargin-bottom: vh(50);\n\n\t\t&>span {\n\t\t\tcolor: $Secondary;\n\t\t}\n\t}\n}\n\n.restaurants {\n\tdisplay: flex;\n\tjustify-content: center;\n\tflex-wrap: wrap;\n\tgap: vh(40);\n}","$Primary: #363853;\n$Secondary: #FF7A50;\n\n"],"names":[],"mappings":"AAKA;;;;;;;;;;;;;AAaC;;;;;;;;AAQC;;;;AAMF"}}]
+}

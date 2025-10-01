@@ -1,0 +1,42 @@
+/* [project]/src/components/UI/DishItem/DishItem.module.scss.module.css [client] (css) */
+.DishItem-module-scss-module__JarUGG__item {
+  background-color: #fff;
+  border-radius: .888889vh;
+  flex-direction: column;
+  align-items: center;
+  width: 23.3333vh;
+  height: 31.1111vh;
+  display: flex;
+}
+
+.DishItem-module-scss-module__JarUGG__item > h1 {
+  color: #363853;
+  margin-top: 2.77778vh;
+  font-size: 1.66667vh;
+  font-style: normal;
+  font-weight: 400;
+  line-height: normal;
+}
+
+.DishItem-module-scss-module__JarUGG__item > p {
+  color: #363853;
+  margin-top: 1.11111vh;
+  font-size: 1.66667vh;
+  font-weight: 600;
+}
+
+.DishItem-module-scss-module__JarUGG__img {
+  width: 16vh;
+  height: 16vh;
+}
+
+.DishItem-module-scss-module__JarUGG__button {
+  color: #fff;
+  border-radius: .222222vh;
+  width: 11.7778vh;
+  height: 3.55556vh;
+  margin-top: 1.11111vh;
+  font-size: 1.66667vh;
+}
+
+/*# sourceMappingURL=src_components_UI_DishItem_DishItem_module_scss_module_css_65f1660e._.single.css.map*/

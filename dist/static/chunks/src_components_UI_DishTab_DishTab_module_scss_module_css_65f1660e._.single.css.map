@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/src/components/UI/DishTab/Users/letrider/Documents/GitHub/web_food_delivery/src/components/UI/DishTab/DishTab.module.scss","turbopack:///turbopack:///[project]/src/components/UI/DishTab/Users/letrider/Documents/GitHub/web_food_delivery/src/styles/_variables.scss"],"sourcesContent":["\n      @use \"@/styles/_variables.scss\" as *;\n      @use \"@/styles/_functions.scss\" as *;\n    \n.tab {\n\tdisplay: flex;\n\tjustify-content: center;\n\talign-items: center;\n\n\tgap: vh(8);\n\n\tcursor: pointer;\n\n\twidth: vh(210);\n\theight: vh(70);\t\n\tbackground-color: white;\n\tborder-radius: vh(8);\n\n\t&>img {\n\t\tobject-fit: contain;\n\t}\n\n\t&>span {\n\t\tfont-family: Rubik;\n\t\tfont-size: vh(20);\n\t\tfont-style: normal;\n\t\tfont-weight: 400;\n\t\tline-height: normal;\n\t}\n\t\ttransition: 0.1s ease-in;\n\t\n\t&.active {\n\t\ttransition: 0.1s ease-in;\n\t\tbackground-color: $Secondary;\n\t\tcolor: white;\n\t\tbox-shadow: 0 vh(4) vh(12) 0 rgba(0, 0, 0, 0.12);\n\t}\n}\n\n.activeIcon {\n\tfill: white;\n\n\tpath {\n\t\tfill: white;\n\t}\n}","$Primary: #363853;\n$Secondary: #FF7A50;\n\n"],"names":[],"mappings":"AAIA;;;;;;;;;;;;AAcC;;;;AAIA;;;;;;;;AAlBD;;;;AA2BC;;;;;;;AAQD"}}]
+}

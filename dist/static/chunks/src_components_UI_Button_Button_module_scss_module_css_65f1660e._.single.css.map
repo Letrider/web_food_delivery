@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/src/components/UI/Button/Users/letrider/Documents/GitHub/web_food_delivery/src/components/UI/Button/Button.module.scss","turbopack:///turbopack:///[project]/src/components/UI/Button/Users/letrider/Documents/GitHub/web_food_delivery/src/styles/_variables.scss"],"sourcesContent":["\n      @use \"@/styles/_variables.scss\" as *;\n      @use \"@/styles/_functions.scss\" as *;\n    \n.button {\n\tdisplay: inline-flex;\n\tjustify-content: center;\n\talign-items: center;\n\n\tbackground-color: $Secondary;\n}","$Primary: #363853;\n$Secondary: #FF7A50;\n\n"],"names":[],"mappings":"AAIA"}}]
+}

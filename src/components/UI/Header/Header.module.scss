@@ -1,0 +1,95 @@
+.header {
+	width: 100%;
+	height: vh(50);
+
+	display: flex;
+	justify-content: space-between;
+	align-items: center;
+
+	&>h1 {
+		display: inline-flex;
+		color: $Primary;
+		font-size: vh(33);
+		font-style: normal;
+		font-weight: 800;
+		line-height: normal;
+		letter-spacing: vh(1.65);
+
+		&>p {
+			color: $Secondary;
+			font-size: vh(33);
+			font-style: normal;
+			font-weight: 800;
+			line-height: normal;
+			letter-spacing: vh(1.65);
+		}
+	}
+
+	// margin-bottom: vh();
+
+}
+
+.block {
+	display: flex;
+
+	&>ul {
+		display: flex;
+		align-items: center;
+
+		gap: vh(60);
+
+		margin-right: vh(62);
+
+		&>li {
+			font-size: vh(18);
+			cursor: pointer;
+		}
+	}
+}
+
+.iconsBlock {
+	display: flex;
+	align-items: center;
+
+	gap: vh(62);
+	margin-right: vh(60);
+}
+
+.signUp {
+	width: vh(120);
+	height: vh(50);
+
+	font-size: vh(18);
+	font-weight: 400;
+
+	color: white;
+
+	border-radius: vh(5);
+
+	box-shadow: 0 vh(22) vh(40) 0 rgba(255, 104, 56, 0.19);
+}
+
+.active {
+	color: $Secondary;
+}
+
+.cartIconContainer {
+	position: relative;
+
+	&::before {
+		display: flex;
+		justify-content: center;
+		align-items: center;
+		position: absolute;
+		content: "4";
+		color: white;
+		font-size: vh(10);
+		width: vh(13);
+		height: vh(13);
+		border-radius: vh(100);
+		left: vh(12);
+		bottom: vh(12);
+		background-color: $Secondary;
+
+	}
+}

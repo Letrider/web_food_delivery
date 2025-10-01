@@ -1,0 +1,91 @@
+/* [project]/src/components/Sections/First/First.module.scss.module.css [client] (css) */
+.First-module-scss-module__v5vfGa__section {
+  padding-left: 24.4444vh;
+  padding-right: 24.4444vh;
+  flex-direction: column;
+  width: 100vw;
+  height: 100vh;
+  padding-top: 11.1111vh;
+  padding-bottom: 7.77778vh;
+  display: flex;
+  position: relative;
+}
+
+.First-module-scss-module__v5vfGa__imgContainer {
+  width: 88.8889vh;
+  height: 80vh;
+  position: absolute;
+  top: 20vh;
+  right: 10.5556vh;
+}
+
+.First-module-scss-module__v5vfGa__img {
+  object-fit: contain;
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  width: 88.8889vh;
+  height: 80vh;
+}
+
+.First-module-scss-module__v5vfGa__buttonsContainer {
+  align-items: center;
+  gap: 3.33333vh;
+  margin-top: 5.55556vh;
+  display: flex;
+}
+
+.First-module-scss-module__v5vfGa__buttonExplore {
+  color: #fff;
+  border-radius: .555556vh;
+  padding: 1.33333vh 2.22222vh;
+  font-size: 2.22222vh;
+  font-weight: 500;
+  box-shadow: 0 2.44444vh 4.88889vh rgba(255, 104, 56, .19);
+}
+
+.First-module-scss-module__v5vfGa__link {
+  color: #363853;
+  font-size: 2.22222vh;
+  position: relative;
+}
+
+.First-module-scss-module__v5vfGa__link:before {
+  content: "";
+  background-color: #363853;
+  width: 100%;
+  height: .111111vh;
+  position: absolute;
+  bottom: .111111vh;
+}
+
+.First-module-scss-module__v5vfGa__textContainer {
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.First-module-scss-module__v5vfGa__textContainer > h1 {
+  color: #363853;
+  text-transform: capitalize;
+  font-size: 7.33333vh;
+  font-weight: 600;
+}
+
+.First-module-scss-module__v5vfGa__textContainer > h1 > span {
+  color: #ff7a50;
+}
+
+.First-module-scss-module__v5vfGa__textContainer > p {
+  color: #363853;
+  text-transform: capitalize;
+  margin-top: 2.22222vh;
+  font-size: 2.22222vh;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 3.33333vh;
+}
+
+/*# sourceMappingURL=src_components_Sections_First_First_module_scss_module_css_65f1660e._.single.css.map*/

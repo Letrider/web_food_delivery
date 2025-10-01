@@ -1,0 +1,81 @@
+/* [project]/src/components/UI/Banner/Banner.module.scss.module.css [client] (css) */
+.Banner-module-scss-module__X_hKIq__Banner {
+  margin-left: auto;
+  margin-right: auto;
+  background-color: #ff7a50;
+  border-radius: 2.22222vh;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 130vh;
+  height: 34.6667vh;
+  margin-bottom: 7.77778vh;
+  display: flex;
+}
+
+.Banner-module-scss-module__X_hKIq__Banner > h1 {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 1.33333vh;
+  font-family: Rubik;
+  font-size: 4.44444vh;
+  font-style: normal;
+  font-weight: 500;
+  line-height: normal;
+}
+
+.Banner-module-scss-module__X_hKIq__Banner > p {
+  color: #fff;
+  text-align: center;
+  margin-bottom: 3.33333vh;
+  font-family: Rubik;
+  font-size: 1.77778vh;
+  font-style: normal;
+  font-weight: 400;
+  line-height: 3.33333vh;
+}
+
+.Banner-module-scss-module__X_hKIq__Banner > .Banner-module-scss-module__X_hKIq__inputBlock {
+  background-color: #fff;
+  border-radius: 111.111vh;
+  justify-content: space-between;
+  align-items: center;
+  width: 93.3333vh;
+  height: 8.88889vh;
+  padding-left: 4.44444vh;
+  padding-right: 1.11111vh;
+  display: flex;
+}
+
+.Banner-module-scss-module__X_hKIq__Banner > .Banner-module-scss-module__X_hKIq__inputBlock > input {
+  width: 64.4444vh;
+  font-size: 2vh;
+}
+
+.Banner-module-scss-module__X_hKIq__Banner > .Banner-module-scss-module__X_hKIq__inputBlock > input::placeholder {
+  color: var(--Primary, #363853);
+  font-family: Rubik;
+  font-size: 2vh;
+}
+
+.Banner-module-scss-module__X_hKIq__button {
+  color: #fff;
+  text-align: center;
+  border-radius: 111.111vh;
+  gap: .777778vh;
+  width: 21.1111vh;
+  height: 6.44444vh;
+  font-family: Rubik;
+  font-size: 2.22222vh;
+  font-style: normal;
+  font-weight: 500;
+  line-height: 30px;
+  display: flex;
+}
+
+.Banner-module-scss-module__X_hKIq__button > svg {
+  width: 1.73333vh;
+  height: 1.73333vh;
+}
+
+/*# sourceMappingURL=src_components_UI_Banner_Banner_module_scss_module_css_65f1660e._.single.css.map*/

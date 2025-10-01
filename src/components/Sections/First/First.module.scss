@@ -1,0 +1,91 @@
+.section {
+	width: 100vw;
+	height: 100vh;
+
+	display: flex;
+	flex-direction: column;
+
+	padding-inline: vh(220);
+  	padding-top: vh(100);
+	padding-bottom: vh(70);
+  	position: relative;
+}
+.imgContainer {
+	width: vh(800);
+	height: vh(720);
+	position: absolute;
+
+	right: vh(95);
+	top: vh(180);
+}
+.img {
+	width: vh(800);
+	height: vh(720);
+	object-fit: contain;
+
+	user-select: none;
+}
+
+.buttonsContainer {
+	margin-top: vh(50);
+	display: flex;
+	align-items: center;
+	gap: vh(30);
+}
+
+.buttonExplore {
+	padding: vh(12) vh(20);
+	border-radius: vh(5);
+	color: white;
+
+	font-size: vh(20);
+	font-weight: 500;
+
+	box-shadow: 0 vh(22) vh(44) 0 rgba(255, 104, 56, 0.19);
+}
+
+.link {
+	position: relative;
+	color: $Primary;
+
+	font-size: vh(20);
+
+	&::before {
+		width: 100%;
+		height: vh(1);
+		background-color: $Primary;
+		content: "";
+		position: absolute;
+		bottom: vh(1);
+	}
+}
+
+.textContainer {
+	width: 100%;
+	height: 100%;
+
+	display: flex;
+	flex-direction: column;
+	justify-content: center;
+
+	&>h1 {
+		font-size: vh(66);
+		font-weight: 600;
+		color: $Primary;
+		text-transform: capitalize;
+
+		&>span {
+			color: $Secondary;
+		}
+	}
+
+	&>p {
+		margin-top: vh(20);
+		color: $Primary;
+		font-size: vh(20);
+		font-style: normal;
+		font-weight: 400;
+		line-height: vh(30); /* 150% */
+		text-transform: capitalize;
+	}
+}

@@ -1,0 +1,34 @@
+
+.section {
+	width: 100vw;
+	height: 130vh;
+
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+
+	padding-inline: vh(160);
+  	padding-top: vh(100);
+	padding-bottom: vh(70);
+  	position: relative;
+
+	&>h1 {
+		color: var(--Primary, #363853);
+		font-family: Rubik;
+		font-size: vh(36);
+		font-weight: 600;
+
+		margin-bottom: vh(50);
+
+		&>span {
+			color: $Secondary;
+		}
+	}
+}
+
+.restaurants {
+	display: flex;
+	justify-content: center;
+	flex-wrap: wrap;
+	gap: vh(40);
+}

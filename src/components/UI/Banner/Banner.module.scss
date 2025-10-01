@@ -1,0 +1,90 @@
+.Banner {
+	display: flex;
+	justify-content: center;
+	flex-direction: column;
+	align-items: center;
+
+	width: vh(1170);
+	height: vh(312);
+
+	margin-inline: auto;
+  	// margin-top: vh(0);
+	margin-bottom: vh(70);
+
+	border-radius: vh(20);
+
+	background-color: $Secondary;
+
+	&>h1 {
+		color: #FFF;
+
+		text-align: center;
+		font-family: Rubik;
+		font-size: vh(40);
+		font-style: normal;
+		font-weight: 500;
+		line-height: normal;
+		margin-bottom: vh(12);
+	}
+
+	&>p {
+		color: #FFF;
+
+		text-align: center;
+		font-family: Rubik;
+		font-size: vh(16);
+		font-style: normal;
+		font-weight: 400;
+		line-height: vh(30); /* 187.5% */
+
+		margin-bottom: vh(30);
+	}
+
+	&>.inputBlock {
+		padding-left: vh(40);
+		padding-right: vh(10);
+		display: flex;
+		justify-content: space-between;
+		align-items: center;
+
+		width: vh(840);
+		height: vh(80);
+		background-color: #fff;
+		border-radius: vh(1000);
+
+		&>input {
+			width: vh(580);
+			font-size: vh(18);
+
+			&::placeholder {
+				color: var(--Primary, #363853);
+font-family: Rubik;
+font-size: vh(18);
+
+			}
+		}
+	}
+}
+
+
+.button {
+	display: flex;
+	gap: vh(7);
+	width: vh(190);
+	height: vh(58);
+	border-radius: vh(1000);
+
+	color: #FFF;
+
+	text-align: center;
+	font-family: Rubik;
+	font-size: vh(20);
+	font-style: normal;
+	font-weight: 500;
+	line-height: 30px; /* 150% */
+
+	&>svg {
+		width: vh(15.6);
+		height: vh(15.6);
+	}
+}

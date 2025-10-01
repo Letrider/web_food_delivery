@@ -1,0 +1,42 @@
+.tab {
+	display: flex;
+	justify-content: center;
+	align-items: center;
+
+	gap: vh(8);
+
+	cursor: pointer;
+
+	width: vh(210);
+	height: vh(70);	
+	background-color: white;
+	border-radius: vh(8);
+
+	&>img {
+		object-fit: contain;
+	}
+
+	&>span {
+		font-family: Rubik;
+		font-size: vh(20);
+		font-style: normal;
+		font-weight: 400;
+		line-height: normal;
+	}
+		transition: 0.1s ease-in;
+	
+	&.active {
+		transition: 0.1s ease-in;
+		background-color: $Secondary;
+		color: white;
+		box-shadow: 0 vh(4) vh(12) 0 rgba(0, 0, 0, 0.12);
+	}
+}
+
+.activeIcon {
+	fill: white;
+
+	path {
+		fill: white;
+	}
+}

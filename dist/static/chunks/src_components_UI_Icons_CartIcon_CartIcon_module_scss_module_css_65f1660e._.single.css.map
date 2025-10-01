@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/src/components/UI/Icons/CartIcon/Users/letrider/Documents/GitHub/web_food_delivery/src/components/UI/Icons/CartIcon/CartIcon.module.scss"],"sourcesContent":["\n      @use \"@/styles/_variables.scss\" as *;\n      @use \"@/styles/_functions.scss\" as *;\n    \n.Cart {\n\twidth: vh(18.5);\n\theight: vh(17.5);\n}"],"names":[],"mappings":"AAIA"}}]
+}

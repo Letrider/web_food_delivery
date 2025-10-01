@@ -1,0 +1,43 @@
+.item {
+	display: flex;
+	align-items: center;
+	flex-direction: column;
+
+	width: vh(210);
+	height: vh(280);
+	background-color: white;
+	border-radius: vh(8);
+
+	&>h1 {
+		margin-top: vh(25);
+		color: $Primary;
+		font-size: vh(15);
+		font-style: normal;
+		font-weight: 400;
+		line-height: normal;
+	}
+
+	&>p {
+		margin-top: vh(10);
+		color: $Primary;
+		font-size: vh(15);
+		font-weight: 600;
+	}
+	
+
+
+}
+
+.img {
+	width: vh(144);
+	height: vh(144);
+}
+
+.button {
+	width: vh(106);
+	height: vh(32);
+	border-radius: vh(2);
+	color: white;
+	font-size: vh(15);
+	margin-top: vh(10);
+}

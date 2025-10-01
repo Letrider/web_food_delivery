@@ -1,0 +1,107 @@
+/* [project]/src/components/Sections/Second/Second.module.scss.module.css [client] (css) */
+.Second-module-scss-module__NDYgvG__section {
+  padding-left: 17.7778vh;
+  padding-right: 17.7778vh;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  padding-top: 11.1111vh;
+  padding-bottom: 7.77778vh;
+  display: flex;
+  position: relative;
+}
+
+.Second-module-scss-module__NDYgvG__headerText {
+  font-size: 4vh;
+  font-weight: bold;
+}
+
+.Second-module-scss-module__NDYgvG__headerText > span {
+  color: #ff7a50;
+}
+
+.Second-module-scss-module__NDYgvG__headerText {
+  margin-bottom: 6.11111vh;
+}
+
+.Second-module-scss-module__NDYgvG__img {
+  -webkit-user-select: none;
+  -moz-user-select: none;
+  user-select: none;
+  width: 80vh;
+  height: 75.5556vh;
+  position: absolute;
+  top: 24.4444vh;
+  right: 8.33333vh;
+}
+
+.Second-module-scss-module__NDYgvG__buttonsContainer {
+  align-items: center;
+  gap: 3.33333vh;
+  margin-top: 5.55556vh;
+  display: flex;
+}
+
+.Second-module-scss-module__NDYgvG__buttonExplore {
+  color: #fff;
+  border-radius: .555556vh;
+  padding: 1.33333vh 2.22222vh;
+  font-size: 2.22222vh;
+  font-weight: 500;
+  box-shadow: 0 2.44444vh 4.88889vh rgba(255, 104, 56, .19);
+}
+
+.Second-module-scss-module__NDYgvG__link {
+  color: #363853;
+  font-size: 2.22222vh;
+  position: relative;
+}
+
+.Second-module-scss-module__NDYgvG__link:before {
+  content: "";
+  background-color: #363853;
+  width: 100%;
+  height: .111111vh;
+  position: absolute;
+  bottom: .111111vh;
+}
+
+.Second-module-scss-module__NDYgvG__textContainer {
+  flex-direction: column;
+  justify-content: center;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.Second-module-scss-module__NDYgvG__textContainer > h1 {
+  color: #363853;
+  text-transform: capitalize;
+  font-size: 7.33333vh;
+  font-weight: 600;
+}
+
+.Second-module-scss-module__NDYgvG__textContainer > h1 > span {
+  color: #ff7a50;
+}
+
+.Second-module-scss-module__NDYgvG__tabs {
+  gap: 3.33333vh;
+  margin-bottom: 4.44444vh;
+  display: flex;
+}
+
+.Second-module-scss-module__NDYgvG__dishes {
+  gap: 3.33333vh;
+  display: flex;
+}
+
+.Second-module-scss-module__NDYgvG__swipes {
+  align-items: center;
+  gap: 2.77778vh;
+  margin-top: 4.44444vh;
+  display: flex;
+}
+
+/*# sourceMappingURL=src_components_Sections_Second_Second_module_scss_module_css_65f1660e._.single.css.map*/

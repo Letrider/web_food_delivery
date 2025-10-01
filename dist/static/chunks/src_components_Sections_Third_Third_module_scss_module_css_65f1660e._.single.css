@@ -1,0 +1,130 @@
+/* [project]/src/components/Sections/Third/Third.module.scss.module.css [client] (css) */
+.Third-module-scss-module__0fqrLa__section {
+  padding-left: 17.7778vh;
+  padding-right: 17.7778vh;
+  flex-direction: column;
+  align-items: center;
+  width: 100vw;
+  height: 100vh;
+  padding-top: 11.1111vh;
+  padding-bottom: 7.77778vh;
+  display: flex;
+  position: relative;
+}
+
+.Third-module-scss-module__0fqrLa__headerText {
+  font-size: 4vh;
+  font-weight: bold;
+}
+
+.Third-module-scss-module__0fqrLa__headerText > span {
+  color: #ff7a50;
+}
+
+.Third-module-scss-module__0fqrLa__headerText {
+  margin-bottom: 6.11111vh;
+}
+
+.Third-module-scss-module__0fqrLa__buttonsContainer {
+  align-items: center;
+  gap: 3.33333vh;
+  margin-top: 5.55556vh;
+  display: flex;
+}
+
+.Third-module-scss-module__0fqrLa__buttonExplore {
+  color: #fff;
+  border-radius: .555556vh;
+  padding: 1.33333vh 2.22222vh;
+  font-size: 2.22222vh;
+  font-weight: 500;
+  box-shadow: 0 2.44444vh 4.88889vh rgba(255, 104, 56, .19);
+}
+
+.Third-module-scss-module__0fqrLa__link {
+  color: #363853;
+  font-size: 2.22222vh;
+  position: relative;
+}
+
+.Third-module-scss-module__0fqrLa__link:before {
+  content: "";
+  background-color: #363853;
+  width: 100%;
+  height: .111111vh;
+  position: absolute;
+  bottom: .111111vh;
+}
+
+.Third-module-scss-module__0fqrLa__tabs {
+  gap: 3.33333vh;
+  margin-bottom: 4.44444vh;
+  display: flex;
+}
+
+.Third-module-scss-module__0fqrLa__dishes {
+  gap: 3.33333vh;
+  display: flex;
+}
+
+.Third-module-scss-module__0fqrLa__swipes {
+  align-items: center;
+  gap: 2.77778vh;
+  margin-top: 4.44444vh;
+  display: flex;
+}
+
+.Third-module-scss-module__0fqrLa__img {
+  width: 69.5556vh;
+  height: 80.3333vh;
+  position: absolute;
+  left: 0;
+}
+
+.Third-module-scss-module__0fqrLa__textContainer {
+  justify-content: flex-end;
+  width: 100%;
+  height: 100%;
+  display: flex;
+}
+
+.Third-module-scss-module__0fqrLa__textContainer > .Third-module-scss-module__0fqrLa__text {
+  flex-direction: column;
+  width: 49.8889vh;
+  height: 55.2222vh;
+  margin-top: 12.6667vh;
+  display: flex;
+}
+
+.Third-module-scss-module__0fqrLa__textContainer > .Third-module-scss-module__0fqrLa__text > h1 {
+  font-size: 4vh;
+  font-weight: 600;
+}
+
+.Third-module-scss-module__0fqrLa__textContainer > .Third-module-scss-module__0fqrLa__text > h1 > span {
+  color: #ff7a50;
+}
+
+.Third-module-scss-module__0fqrLa__textContainer > .Third-module-scss-module__0fqrLa__text > p {
+  color: #363853;
+  margin-top: 3.33333vh;
+  margin-bottom: 1.44444vh;
+  font-size: 2.22222vh;
+  font-style: normal;
+  font-weight: 400;
+}
+
+.Third-module-scss-module__0fqrLa__resturent {
+  margin-bottom: 5.55556vh;
+}
+
+.Third-module-scss-module__0fqrLa__button {
+  color: #fff;
+  border-radius: 11.1111vh 11.1111vh 0;
+  width: 19.5556vh;
+  height: 6.44444vh;
+  font-size: 2.22222vh;
+  box-shadow: 0 2.44444vh 4.44444vh rgba(255, 104, 56, .19);
+}
+
+/*# sourceMappingURL=src_components_Sections_Third_Third_module_scss_module_css_65f1660e._.single.css.map*/

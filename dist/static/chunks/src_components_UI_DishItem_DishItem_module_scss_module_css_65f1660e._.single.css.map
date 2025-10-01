@@ -1,0 +1,6 @@
+{
+  "version": 3,
+  "sources": [],
+  "sections": [
+    {"offset": {"line": 1, "column": 0}, "map": {"version":3,"sources":["turbopack:///turbopack:///[project]/src/components/UI/DishItem/Users/letrider/Documents/GitHub/web_food_delivery/src/components/UI/DishItem/DishItem.module.scss","turbopack:///turbopack:///[project]/src/components/UI/DishItem/Users/letrider/Documents/GitHub/web_food_delivery/src/styles/_variables.scss"],"sourcesContent":["\n      @use \"@/styles/_variables.scss\" as *;\n      @use \"@/styles/_functions.scss\" as *;\n    \n.item {\n\tdisplay: flex;\n\talign-items: center;\n\tflex-direction: column;\n\n\twidth: vh(210);\n\theight: vh(280);\n\tbackground-color: white;\n\tborder-radius: vh(8);\n\n\t&>h1 {\n\t\tmargin-top: vh(25);\n\t\tcolor: $Primary;\n\t\tfont-size: vh(15);\n\t\tfont-style: normal;\n\t\tfont-weight: 400;\n\t\tline-height: normal;\n\t}\n\n\t&>p {\n\t\tmargin-top: vh(10);\n\t\tcolor: $Primary;\n\t\tfont-size: vh(15);\n\t\tfont-weight: 600;\n\t}\n\t\n\n\n}\n\n.img {\n\twidth: vh(144);\n\theight: vh(144);\n}\n\n.button {\n\twidth: vh(106);\n\theight: vh(32);\n\tborder-radius: vh(2);\n\tcolor: white;\n\tfont-size: vh(15);\n\tmargin-top: vh(10);\n}\n","$Primary: #363853;\n$Secondary: #FF7A50;\n\n"],"names":[],"mappings":"AAIA;;;;;;;;;;AAUC;;;;;;;;;AASA;;;;;;;AAWD;;;;;AAKA"}}]
+}
